@@ -19,6 +19,8 @@ const Payment = () => {
   const history = useHistory();
   const stripe = useStripe();
   const elements = useElements();
+  const TEST_CLIENT_SECRET =
+    "sk_test_51RO202GgBuZH9yc1ff2JbslHQzT1momeXcnes9kqKWPuRH1XjeYbQDNnYLk052COdD2tK6wsbx442OQSgJt3P1Be00VqipukW2";
 
   const saveOrderToHistory = (paymentData = {}) => {
     try {
