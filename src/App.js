@@ -17,7 +17,9 @@ import Payment from "./components/Payment";
 import { loadStripe } from "@stripe/stripe-js";
 import { Elements } from "@stripe/react-stripe-js";
 
-const promise = loadStripe(process.env.REACT_APP_STRIPE_PUBLISHABLE_KEY);
+const promise = loadStripe(
+  "pk_test_51RO202GgBuZH9yc1vkI5zyJu2E3RJCGiqnbDE7NMDv9c8LiweAu8xZPdXFGbDTtufJGqwVL5UyYTZ8ueeYc0MI3E00UIY6Plyt"
+);
 
 const App = () => {
   const shoppingContext = useContext(ShoppingContext);
