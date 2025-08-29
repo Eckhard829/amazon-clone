@@ -1,0 +1,25 @@
+.checkout {
+    display: flex;
+    padding: 20px;
+    background-color: #f3f3f3;
+  }
+  
+  .checkout_left {
+    flex: 0.7;
+    background-color: white;
+    padding: 20px;
+  }
+  
+  .checkout_right {
+    flex: 0.3;
+    padding: 20px;
+  }
+  
+  .checkout_ad {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  .checkout_title {
+    margin-bottom: 10px;
+  }
